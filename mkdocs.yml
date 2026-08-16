@@ -1,0 +1,11 @@
+site_name: Vault18 Card Catalog
+theme:
+  name: material
+  palette:
+    primary: purple
+    accent: lime
+
+nav:
+  - Home: index.md
+  - Magic:
+    - Hobbit: mtg/hobbit.md
